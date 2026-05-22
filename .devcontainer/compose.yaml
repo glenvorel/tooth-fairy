@@ -1,0 +1,19 @@
+services:
+
+  "{{project_name}}":
+    container_name: "{{project_name}}"
+    hostname: "{{project_name}}"
+    build:
+      context: ..
+      dockerfile: .devcontainer/python.dockerfile
+    image: "{{project_name}}"
+    env_file:
+      - .env
+    volumes:
+      - ../:/workspace/
+    working_dir: /workspace/
+    command: /bin/bash
+    tty: true
+    stdin_open: true
+    ports:
+      - 8000:8000

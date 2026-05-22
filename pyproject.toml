@@ -1,0 +1,29 @@
+[project]
+name = "{{project_name}}"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = [
+  "F",   # Pyflakes (unused imports, undefined variables, etc.)
+  "E",   # Pycodestyle (PEP 8 errors)
+  "W",   # Pycodestyle warnings
+  "UP",  # Pyupgrade (Python upgrade recommendations)
+  "PL",  # Pylint (additional static analysis)
+  "I",   # isort (import sorting)
+  "C90", # mccabe (cyclomatic complexity checks)
+]
+ignore = [
+  "E501"  # line length (overridden by `line-length` setting)
+]
+
+[tool.ruff.lint.pylint]
+max-args = 10
+
+[tool.ruff.lint.isort]
+lines-after-imports = 2
+force-sort-within-sections = true

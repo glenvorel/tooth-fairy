@@ -1,0 +1,54 @@
+{
+  "name": "{{project_name}}",
+  "dockerComposeFile": "compose.yaml",
+  "service": "{{project_name}}",
+  "workspaceFolder": "/workspace/",
+  "remoteEnv": {
+    "HTTP_PROXY": "http://proxy.azu.dbgcloud.io:3128",
+    "HTTPS_PROXY": "http://proxy.azu.dbgcloud.io:3128",
+    "NO_PROXY": "login.microsoftonline.com,.cedelgroup.com,.deutsche-boerse.de,.dbgcloud.io,.internal,.xeop.de,.svc,.local,localhost,127.0.0.1,169.254.169.254,sts.deutsche-boerse.com,.ci.dom,.devpnrad.net,.ondbag.com,.azure-automation.net,.metadata.azure.com"
+  },
+  // "features": {},
+  // "forwardPorts": [8000],
+  // "postStartCommand": "http-server -p 8080",
+  // "postCreateCommand": "npm install -g http-server && npm install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-python.debugpy",
+        "esbenp.prettier-vscode",
+        "streetsidesoftware.code-spell-checker",
+        "github.copilot",
+        "github.copilot-chat",
+        "charliermarsh.ruff"
+      ],
+      "settings": {
+        // Proxy settings are defined so VS Code can install extensions.
+        "http.proxyStrictSSL": false,
+        "http.proxy": "http://proxy.azu.dbgcloud.io:3128",
+        "https.proxy": "http://proxy.azu.dbgcloud.io:3128",
+        "http.noProxy": [
+          "login.microsoftonline.com",
+          ".cedelgroup.com",
+          ".deutsche-boerse.de",
+          ".dbgcloud.io",
+          ".internal",
+          ".xeop.de",
+          ".svc",
+          ".local",
+          "localhost"
+        ],
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.quickSuggestions": {
+          "strings": "on"
+        },
+        "[python]": {
+          "editor.defaultFormatter": "charliermarsh.ruff"
+        }
+      }
+    }
+  }
+}
