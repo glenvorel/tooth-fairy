@@ -4,6 +4,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
   base: './',
+  build: { outDir: 'docs' },
   server: {
     host: true, // bind to 0.0.0.0 so VS Code port forwarding works inside dev container
     port: 5173,
