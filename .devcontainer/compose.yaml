@@ -1,12 +1,12 @@
 services:
 
-  "{{project_name}}":
-    container_name: "{{project_name}}"
-    hostname: "{{project_name}}"
+  "tooth-fairy":
+    container_name: "tooth-fairy"
+    hostname: "tooth-fairy"
     build:
       context: ..
       dockerfile: .devcontainer/python.dockerfile
-    image: "{{project_name}}"
+    image: "tooth-fairy"
     env_file:
       - .env
     volumes:

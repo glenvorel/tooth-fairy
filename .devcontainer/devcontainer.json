@@ -1,7 +1,7 @@
 {
-  "name": "{{project_name}}",
+  "name": "tooth-fairy",
   "dockerComposeFile": "compose.yaml",
-  "service": "{{project_name}}",
+  "service": "tooth-fairy",
   "workspaceFolder": "/workspace/",
   "remoteEnv": {
     "HTTP_PROXY": "http://proxy.azu.dbgcloud.io:3128",

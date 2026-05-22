@@ -1,0 +1,54 @@
+/* Tooth Fairy — Design Tokens */
+:root {
+  /* Backgrounds */
+  --bg: #09090f;
+  --surface: #131320;
+  --border: #2a2a4a;
+
+  /* Accent colours */
+  --accent-cyan: #00e5ff;
+  --accent-violet: #9d4eff;
+  --accent-lime: #39ff14;
+
+  /* Tooth zone states */
+  --tooth-inactive: #1e1e36;
+  --tooth-done: #1a3020;
+  --tooth-glow: rgba(0, 229, 255, 0.35);
+
+  /* Text */
+  --text-primary: #f0f0ff;
+  --text-secondary: #7070a0;
+
+  /* Timer urgent */
+  --timer-urgent: #ff4b6e;
+}
+
+/* Global reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100dvh;
+}
+
+#root {
+  min-height: 100dvh;
+}

@@ -38,7 +38,7 @@ ENV REQUESTS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt
 ENV SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
 
 # Install uv
-RUN curl -LsSf https://astral.sh/uv/install.sh | sh
+RUN curl -LsSfk https://astral.sh/uv/install.sh | sh
 ENV UV_PROJECT_ENVIRONMENT=/usr/local/
 
 WORKDIR /workspace/

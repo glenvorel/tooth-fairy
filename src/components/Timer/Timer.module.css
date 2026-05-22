@@ -1,0 +1,23 @@
+.timer {
+  font-size: 4rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  transition: color 0.3s ease;
+  line-height: 1;
+}
+
+.urgent {
+  color: var(--timer-urgent);
+  animation: urgent-pulse 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes urgent-pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
